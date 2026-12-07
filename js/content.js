@@ -28,9 +28,9 @@ window.SITE = {
       "Besides software development, I also enjoy teaching at university."
     ],
     now: {
-      text: "Currently building a Linked Open Data chat assistant as part of COST Action CA23147.",
-      url: "https://github.com/tskhirtladze/sztaki-lod-chatbot",
-      label: "See the project"
+      text: "Recently developed a Linked Open Data chatbot as part of COST Action CA23147.",
+      url: "https://lod.dsd.sztaki.hu/vac/",
+      label: "Explore the chatbot here."
     },
     interests: ["Data Analysis", "Research Software", "Open Science", "Agent-Based Modelling"],
     education: [
